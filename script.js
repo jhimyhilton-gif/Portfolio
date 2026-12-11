@@ -137,7 +137,7 @@
   ];
 
   var TIMELINE = [
-    {dateEn:"May 2026", dateEs:"Mayo 2026", titleEn:"Bachelor of Business Administration — Information Systems", titleEs:"Bachillerato en Administración de Empresas — Sistemas de Información", subEn:"Ana G. Mendez University · GPA 3.91", subEs:"Ana G. Mendez University · GPA 3.91", honors:"Summa Cum Laude", file:"assets/Certifiaciones/Ana%20G.%20Mendes%20University.pdf", diploma:true},
+    {dateEn:"May 2026", dateEs:"Mayo 2026", titleEn:"Bachelor of Business Administration — Information Systems", titleEs:"Bachillerato en Administración de Empresas — Sistemas de Información", subEn:"Ana G. Mendez University · GPA 3.91", subEs:"Ana G. Mendez University · GPA 3.91", honors:"Summa Cum Laude", file:"assets/Certifiaciones/Ana%20G.%20Mendes%20University.pdf", diploma:true, preview:"assets/Certifiaciones/Screenshot%202026-12-11%20150246.png"},
     {dateEn:"May 29, 2026", dateEs:"29 de mayo de 2026", titleEn:"AI Course: From Zero to Agents", titleEs:"Curso de IA: De 0 a Agentes", subEn:"BIG school & Jon Hernández · Certificate of attendance · 6 hours", subEs:"BIG school y Jon Hernández · Certificado de asistencia · 6 horas", file:"assets/Certifiaciones/1780078031375.jpg"},
     {dateEn:"September 13, 2025", dateEs:"13 de septiembre de 2025", titleEn:"Legacy Responsive Web Design V8", titleEs:"Legacy Responsive Web Design V8", subEn:"freeCodeCamp · Developer certification · Approximately 300 hours", subEs:"freeCodeCamp · Certificación de desarrollador · Aproximadamente 300 horas", file:"assets/Certifiaciones/Screenshot%202026-08-22%20135525.png", verify:"https://freecodecamp.org/certification/jhimyhilton/responsive-web-design"},
     {dateEn:"Certificate", dateEs:"Certificado", titleEn:"HTML5 & CSS Certificate", titleEs:"Certificado HTML5 y CSS", subEn:"", subEs:""},
@@ -239,7 +239,7 @@
         + (t.subEn ? '<p>'+ esc(currentLang==="en"?t.subEn:t.subEs) +'</p>' : '')
         + (t.honors ? '<div class="credential-honors">'+esc(t.honors)+'</div>' : '')
         + (t.file ? '<div class="credential-actions"><a class="btn" href="'+t.file+'" target="_blank" rel="noopener noreferrer">'+(currentLang==="en"?(t.diploma?"View Diploma":"View Certificate"):(t.diploma?"Ver diploma":"Ver certificado"))+'</a><a class="btn" href="'+t.file+'" download>'+(currentLang==="en"?"Download":"Descargar")+'</a>'+(t.verify?'<a class="btn" href="'+t.verify+'" target="_blank" rel="noopener noreferrer">'+(currentLang==="en"?"Verify Credential":"Verificar credencial")+'</a>':'')+'</div>' : '')
-        + (t.file && !t.diploma ? '<a class="credential-preview" href="'+t.file+'" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="'+t.file+'" alt="'+esc(currentLang==="en"?t.titleEn:t.titleEs)+'"></a>' : '')
+        + (t.preview || (t.file && !t.diploma) ? '<a class="credential-preview" href="'+(t.preview || t.file)+'" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="'+(t.preview || t.file)+'" alt="'+esc(currentLang==="en"?t.titleEn:t.titleEs)+'"></a>' : '')
         + '</div>';
     }).join("");
   }
