@@ -32,7 +32,7 @@
       "resume.download":"Download PDF","resume.previewBadge":"Preview","resume.pendingBadge":"Résumé PDF ready to download",
       "contact.eyebrow":"Contact","contact.title":"Let's talk data","contact.sub":"Open to Data Analyst, BI Analyst, and Junior Data Analyst roles — remote or in Puerto Rico.",
       "contact.name":"Name","contact.email":"Email","contact.company":"Company","contact.reason":"Reason for contact","contact.message":"Message","contact.send":"Send Message","contact.provider":"Send using","contact.defaultMail":"Default email app (Apple Mail, etc.)",
-      "contact.linkedinSub":"Professional profile","contact.githubSub":"Code & projects","contact.emailLabel":"Email","contact.emailSub":"Direct contact","contact.phoneLabel":"Phone","contact.phoneSub":"Call or text",
+      "contact.linkedinSub":"Professional profile","contact.githubSub":"Code & projects","contact.emailLabel":"Email","contact.emailSub":"Direct contact","contact.phoneLabel":"Phone","contact.phoneSub":"Call or text","contact.copyEmail":"Copy email address","contact.copyPhone":"Copy phone number","contact.call":"Call","contact.sms":"Send text (SMS)",
       "contact.placeholder":"Placeholder","contact.placeholder2":"LinkedIn (placeholder)","contact.placeholder3":"GitHub (placeholder)",
       "footer.tag":"Data Analyst Portfolio"
     },
@@ -66,7 +66,7 @@
       "resume.download":"Descargar PDF","resume.previewBadge":"Vista previa","resume.pendingBadge":"Résumé en PDF listo para descargar",
       "contact.eyebrow":"Contacto","contact.title":"Hablemos de datos","contact.sub":"Disponible para roles de Data Analyst, BI Analyst y Junior Data Analyst — remoto o en Puerto Rico.",
       "contact.name":"Nombre","contact.email":"Correo electrónico","contact.company":"Empresa","contact.reason":"Motivo del contacto","contact.message":"Mensaje","contact.send":"Enviar Mensaje","contact.provider":"Enviar mediante","contact.defaultMail":"Aplicación de correo predeterminada (Apple Mail, etc.)",
-      "contact.linkedinSub":"Perfil profesional","contact.githubSub":"Código y proyectos","contact.emailLabel":"Correo","contact.emailSub":"Contacto directo","contact.phoneLabel":"Teléfono","contact.phoneSub":"Llama o envía un mensaje",
+      "contact.linkedinSub":"Perfil profesional","contact.githubSub":"Código y proyectos","contact.emailLabel":"Correo","contact.emailSub":"Contacto directo","contact.phoneLabel":"Teléfono","contact.phoneSub":"Llama o envía un mensaje","contact.copyEmail":"Copiar correo electrónico","contact.copyPhone":"Copiar número","contact.call":"Llamar","contact.sms":"Enviar mensaje de texto (SMS)",
       "contact.placeholder":"Provisional","contact.placeholder2":"LinkedIn (provisional)","contact.placeholder3":"GitHub (provisional)",
       "footer.tag":"Portafolio de Data Analyst"
     }
@@ -390,6 +390,28 @@
   });
   document.querySelectorAll(".lang-toggle button").forEach(function(button){
     button.addEventListener("click", renderContactStatus);
+  });
+
+  // Contact shortcuts: copy details and manage expandable menus.
+  document.querySelectorAll("[data-copy-contact]").forEach(function(button){
+    button.addEventListener("click", async function(){
+      var value = button.getAttribute("data-copy-contact");
+      var status = button.parentElement.querySelector(".contact-copy-status");
+      try {
+        await navigator.clipboard.writeText(value);
+        status.textContent = currentLang === "es" ? "¡Copiado!" : "Copied!";
+      } catch(error) {
+        status.textContent = (currentLang === "es" ? "Copia manualmente: " : "Copy manually: ") + value;
+      }
+    });
+  });
+  document.querySelectorAll(".contact-options").forEach(function(menu){
+    menu.addEventListener("toggle", function(){
+      if(menu.open) document.querySelectorAll(".contact-options[open]").forEach(function(other){ if(other !== menu) other.open = false; });
+    });
+    menu.addEventListener("keydown", function(event){
+      if(event.key === "Escape"){ menu.open = false; menu.querySelector("summary").focus(); }
+    });
   });
 
   // init: restore language preference
