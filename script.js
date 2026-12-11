@@ -3,8 +3,9 @@
 
   var I18N = {
     en: {
+      "nav.freelance":"Services","freelance.eyebrow":"Freelance Services","freelance.title":"Turn your data into business insights.","freelance.sub":"Practical data analysis and reporting for small businesses, teams and independent professionals.","freelance.excel":"Excel Data Analysis","freelance.excelDesc":"Spreadsheets, formulas, summaries and organized reports.","freelance.clean":"Data Cleaning","freelance.cleanDesc":"Remove duplicates, standardize formats and prepare Excel or CSV data for analysis.","freelance.sql":"SQL Analytics","freelance.sqlDesc":"PostgreSQL queries, joins, aggregations and answers to business questions.","freelance.business":"Business Reporting","freelance.businessDesc":"Sales trends, KPIs, charts and clear Excel reports to support decisions.","freelance.cta":"Request a Free Quote","freelance.note":"Available for remote projects in English and Spanish.",
       "nav.about":"About","nav.skills":"Skills","nav.projects":"Projects","nav.education":"Education","nav.resume":"Résumé","nav.contact":"Contact",
-      "hero.kicker":"Open to Data Analyst opportunities","hero.name":"Jhimy Hilton Castillo","hero.role":"Data Analyst | Information Systems Graduate",
+      "hero.kicker":"Open to Data Analyst roles and freelance projects","hero.name":"Jhimy Hilton Castillo","hero.role":"Data Analyst | Information Systems Graduate",
       "hero.tagline":"Turning data into clear insight for better decisions.","hero.location":"San Juan, Puerto Rico","hero.languages":"Spanish & English",
       "hero.cta1":"View Projects","hero.cta2":"Download Résumé","hero.cta3":"Contact Me","hero.scroll":"SCROLL",
       "band.degree":"BBA — Information Systems","band.uni":"Universidad Ana G. Méndez","band.gpaLabel":"Academic performance",
@@ -30,15 +31,16 @@
       "currently.text":"I'm currently strengthening my skills in SQL, Excel, Power BI, and Python, while building real data projects for my portfolio and looking for my first professional opportunity as a Data Analyst.",
       "resume.eyebrow":"Résumé","resume.title":"Get the full picture","resume.sub":"A one page summary of my education, skills, and background — ready to download.",
       "resume.download":"Download PDF","resume.previewBadge":"Preview","resume.pendingBadge":"Résumé PDF ready to download",
-      "contact.eyebrow":"Contact","contact.title":"Let's talk data","contact.sub":"Open to Data Analyst, BI Analyst, and Junior Data Analyst roles — remote or in Puerto Rico.",
+      "contact.eyebrow":"Contact","contact.title":"Let's talk data","contact.sub":"Open to Data Analyst roles and freelance projects — remote or in Puerto Rico.",
       "contact.name":"Name","contact.email":"Email","contact.company":"Company","contact.reason":"Reason for contact","contact.message":"Message","contact.send":"Send Message","contact.provider":"Send using","contact.defaultMail":"Default email app (Apple Mail, etc.)",
       "contact.linkedinSub":"Professional profile","contact.githubSub":"Code & projects","contact.emailLabel":"Email","contact.emailSub":"Direct contact","contact.phoneLabel":"Phone","contact.phoneSub":"Call or text","contact.copyEmail":"Copy email address","contact.copyPhone":"Copy phone number","contact.call":"Call","contact.sms":"Send text (SMS)",
       "contact.placeholder":"Placeholder","contact.placeholder2":"LinkedIn (placeholder)","contact.placeholder3":"GitHub (placeholder)",
       "footer.tag":"Data Analyst Portfolio"
     },
     es: {
+      "nav.freelance":"Servicios","freelance.eyebrow":"Servicios Freelance","freelance.title":"Convierte tus datos en información útil.","freelance.sub":"Análisis de datos y reportes prácticos para pequeños negocios, equipos y profesionales independientes.","freelance.excel":"Análisis de datos en Excel","freelance.excelDesc":"Hojas de cálculo, fórmulas, resúmenes y reportes organizados.","freelance.clean":"Limpieza de datos","freelance.cleanDesc":"Eliminación de duplicados, estandarización de formatos y preparación de datos Excel o CSV.","freelance.sql":"Análisis con SQL","freelance.sqlDesc":"Consultas PostgreSQL, joins, agregaciones y respuestas a preguntas de negocio.","freelance.business":"Reportes de negocios","freelance.businessDesc":"Tendencias de ventas, indicadores, gráficos y reportes claros en Excel.","freelance.cta":"Solicitar cotización gratuita","freelance.note":"Disponible para proyectos remotos en inglés y español.",
       "nav.about":"Sobre mí","nav.skills":"Habilidades","nav.projects":"Proyectos","nav.education":"Educación","nav.resume":"Résumé","nav.contact":"Contacto",
-      "hero.kicker":"Disponible para oportunidades como Data Analyst","hero.name":"Jhimy Hilton Castillo","hero.role":"Data Analyst | Graduado en Sistemas de Información",
+      "hero.kicker":"Disponible para empleos de Data Analyst y proyectos freelance","hero.name":"Jhimy Hilton Castillo","hero.role":"Data Analyst | Graduado en Sistemas de Información",
       "hero.tagline":"Transformando datos en información clara para tomar mejores decisiones.","hero.location":"San Juan, Puerto Rico","hero.languages":"Español e inglés",
       "hero.cta1":"Ver Proyectos","hero.cta2":"Descargar Résumé","hero.cta3":"Contactarme","hero.scroll":"DESLIZA",
       "band.degree":"Bachillerato en Administración de Empresas — Sistemas de Información","band.uni":"Universidad Ana G. Méndez","band.gpaLabel":"Desempeño académico",
@@ -64,7 +66,7 @@
       "currently.text":"Actualmente estoy fortaleciendo mis conocimientos en SQL, Excel, Power BI y Python, mientras desarrollo proyectos con datos reales para mi portafolio y busco mi primera oportunidad profesional como Data Analyst.",
       "resume.eyebrow":"Résumé","resume.title":"Conoce el panorama completo","resume.sub":"Un resumen de una página con mi educación, habilidades y trayectoria — listo para descargar.",
       "resume.download":"Descargar PDF","resume.previewBadge":"Vista previa","resume.pendingBadge":"Résumé en PDF listo para descargar",
-      "contact.eyebrow":"Contacto","contact.title":"Hablemos de datos","contact.sub":"Disponible para roles de Data Analyst, BI Analyst y Junior Data Analyst — remoto o en Puerto Rico.",
+      "contact.eyebrow":"Contacto","contact.title":"Hablemos de datos","contact.sub":"Disponible para empleos de Data Analyst y proyectos freelance — remoto o en Puerto Rico.",
       "contact.name":"Nombre","contact.email":"Correo electrónico","contact.company":"Empresa","contact.reason":"Motivo del contacto","contact.message":"Mensaje","contact.send":"Enviar Mensaje","contact.provider":"Enviar mediante","contact.defaultMail":"Aplicación de correo predeterminada (Apple Mail, etc.)",
       "contact.linkedinSub":"Perfil profesional","contact.githubSub":"Código y proyectos","contact.emailLabel":"Correo","contact.emailSub":"Contacto directo","contact.phoneLabel":"Teléfono","contact.phoneSub":"Llama o envía un mensaje","contact.copyEmail":"Copiar correo electrónico","contact.copyPhone":"Copiar número","contact.call":"Llamar","contact.sms":"Enviar mensaje de texto (SMS)",
       "contact.placeholder":"Provisional","contact.placeholder2":"LinkedIn (provisional)","contact.placeholder3":"GitHub (provisional)",
@@ -156,6 +158,7 @@
   ];
 
   var REASONS = [
+    {en:"Freelance project", es:"Proyecto freelance"},
     {en:"Job opportunity", es:"Oportunidad laboral"},
     {en:"Collaboration", es:"Colaboración"},
     {en:"Data analysis project", es:"Proyecto de análisis de datos"},
@@ -252,8 +255,10 @@
 
   function renderReasons(){
     var wrap = document.getElementById("reasonChips");
+    var selected = wrap.querySelector("input:checked");
+    var selectedReason = selected ? selected.value : "Job opportunity";
     wrap.innerHTML = REASONS.map(function(r,i){
-      return '<label class="reason-chip"><input type="radio" name="reason" value="'+esc(r.en)+'" '+(i===0?'checked':'')+'>'+ (currentLang==="en"?r.en:r.es) +'</label>';
+      return '<label class="reason-chip"><input type="radio" name="reason" value="'+esc(r.en)+'" '+(r.en === selectedReason ? 'checked' : '')+'>'+ (currentLang==="en"?r.en:r.es) +'</label>';
     }).join("");
   }
 
@@ -414,6 +419,12 @@
     menu.addEventListener("keydown", function(event){
       if(event.key === "Escape"){ menu.open = false; menu.querySelector("summary").focus(); }
     });
+  });
+
+  var quote = document.getElementById("freelanceQuote");
+  if(quote) quote.addEventListener("click", function(){
+    var reason = document.querySelector('#reasonChips input[value="Freelance project"]');
+    if(reason) reason.checked = true;
   });
 
   // init: restore language preference
