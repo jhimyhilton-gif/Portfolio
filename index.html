@@ -231,6 +231,15 @@
           <label data-i18n="contact.message">Message</label>
           <textarea name="message" rows="4" required></textarea>
         </div>
+        <div class="form-row">
+          <label for="emailProvider" data-i18n="contact.provider">Send using</label>
+          <select id="emailProvider" name="emailProvider" style="color-scheme: dark; color:var(--text); background:var(--panel);">
+            <option value="gmail">Gmail</option>
+            <option value="outlook">Outlook / Hotmail</option>
+            <option value="yahoo">Yahoo Mail</option>
+            <option value="default" data-i18n="contact.defaultMail">Default email app (Apple Mail, etc.)</option>
+          </select>
+        </div>
         <button type="submit" class="btn btn-primary" data-i18n="contact.send">Send Message</button>
       </form>
     </div>
