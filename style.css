@@ -317,3 +317,11 @@ footer .foot-links{display:flex; justify-content:center; gap:22px; margin-bottom
 .contact-menu a:hover, .contact-menu button:hover, .contact-menu a:focus-visible, .contact-menu button:focus-visible { background:rgba(59,130,246,.12); outline:1px solid var(--accent); }
 .contact-copy-status { font-size:.8rem; overflow-wrap:anywhere; }
 .contact-copy-status:empty { display:none; }
+
+/* Academic credentials */
+.credential-honors { color:#e8c46b; font-weight:700; margin-top:8px; }
+.credential-actions { display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; }
+.credential-actions .btn { border:1px solid var(--border-strong); padding:8px 13px; font-size:.8rem; text-decoration:none; }
+.credential-actions .btn:hover { border-color:var(--accent); }
+.credential-preview { display:block; max-width:460px; margin-top:16px; }
+.credential-preview img { display:block; width:100%; height:auto; border:1px solid var(--border); border-radius:10px; }
