@@ -304,3 +304,16 @@ footer .foot-links{display:flex; justify-content:center; gap:22px; margin-bottom
   .scroll-cue .line{animation:none;}
   .hero-kicker .pulse{animation:none;}
 }
+
+/* Expandable contact shortcuts */
+.contact-options { min-width:0; }
+.contact-options summary { cursor:pointer; list-style:none; }
+.contact-options summary::-webkit-details-marker { display:none; }
+.contact-options summary > span:not(.contact-chevron) { overflow-wrap:anywhere; min-width:0; }
+.contact-chevron { flex-shrink:0; transition:transform .2s; }
+.contact-options[open] .contact-chevron { transform:rotate(180deg); }
+.contact-menu { display:grid; gap:6px; padding:10px 12px; border:1px solid var(--border); border-radius:10px; margin-top:6px; }
+.contact-menu a, .contact-menu button { display:block; text-align:left; font:inherit; color:inherit; background:transparent; border:0; border-radius:6px; padding:10px; cursor:pointer; text-decoration:none; }
+.contact-menu a:hover, .contact-menu button:hover, .contact-menu a:focus-visible, .contact-menu button:focus-visible { background:rgba(59,130,246,.12); outline:1px solid var(--accent); }
+.contact-copy-status { font-size:.8rem; overflow-wrap:anywhere; }
+.contact-copy-status:empty { display:none; }
