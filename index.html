@@ -210,7 +210,7 @@
       <div class="eyebrow" data-i18n="contact.eyebrow">Contact</div>
       <h2 class="section-title reveal" data-i18n="contact.title">Let's talk data</h2>
       <p class="section-sub" data-i18n="contact.sub">Open to Data Analyst, BI Analyst, and Junior Data Analyst roles — remote or in Puerto Rico.</p>
-      <form id="contactForm">
+      <form id="contactForm" action="https://formspree.io/f/xgayalnr" method="POST">
         <div class="form-row">
           <label data-i18n="contact.name">Name</label>
           <input type="text" name="name" required>
@@ -231,16 +231,9 @@
           <label data-i18n="contact.message">Message</label>
           <textarea name="message" rows="4" required></textarea>
         </div>
-        <div class="form-row">
-          <label for="emailProvider" data-i18n="contact.provider">Send using</label>
-          <select id="emailProvider" name="emailProvider" style="color-scheme: dark; color:var(--text); background:var(--panel);">
-            <option value="gmail">Gmail</option>
-            <option value="outlook">Outlook / Hotmail</option>
-            <option value="yahoo">Yahoo Mail</option>
-            <option value="default" data-i18n="contact.defaultMail">Default email app (Apple Mail, etc.)</option>
-          </select>
-        </div>
+        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
         <button type="submit" class="btn btn-primary" data-i18n="contact.send">Send Message</button>
+        <p id="contactStatus" role="status" aria-live="polite" style="margin-top:12px;"></p>
       </form>
     </div>
     <div class="contact-side">
