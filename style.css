@@ -325,3 +325,11 @@ footer .foot-links{display:flex; justify-content:center; gap:22px; margin-bottom
 .credential-actions .btn:hover { border-color:var(--accent); }
 .credential-preview { display:block; max-width:460px; margin-top:16px; }
 .credential-preview img { display:block; width:100%; height:auto; border:1px solid var(--border); border-radius:10px; }
+
+/* Freelance services */
+#freelance{border-bottom:1px solid var(--border);scroll-margin-top:64px;}
+.freelance-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;}
+.freelance-cta{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin-top:30px;}
+.freelance-cta p{color:var(--text-dim);font-size:.9rem;}
+.nav-links{gap:18px;}
+@media(max-width:680px){.freelance-grid{grid-template-columns:1fr;}}
