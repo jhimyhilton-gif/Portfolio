@@ -140,7 +140,6 @@
     {dateEn:"May 2026", dateEs:"Mayo 2026", titleEn:"Bachelor of Business Administration — Information Systems", titleEs:"Bachillerato en Administración de Empresas — Sistemas de Información", subEn:"Ana G. Mendez University · GPA 3.91", subEs:"Ana G. Mendez University · GPA 3.91", honors:"Summa Cum Laude", file:"assets/Certifiaciones/Ana%20G.%20Mendes%20University.pdf", diploma:true, preview:"assets/Certifiaciones/Screenshot%202026-12-11%20150246.png"},
     {dateEn:"May 29, 2026", dateEs:"29 de mayo de 2026", titleEn:"AI Course: From Zero to Agents", titleEs:"Curso de IA: De 0 a Agentes", subEn:"BIG school & Jon Hernández · Certificate of attendance · 6 hours", subEs:"BIG school y Jon Hernández · Certificado de asistencia · 6 horas", file:"assets/Certifiaciones/1780078031375.jpg"},
     {dateEn:"September 13, 2025", dateEs:"13 de septiembre de 2025", titleEn:"Legacy Responsive Web Design V8", titleEs:"Legacy Responsive Web Design V8", subEn:"freeCodeCamp · Developer certification · Approximately 300 hours", subEs:"freeCodeCamp · Certificación de desarrollador · Aproximadamente 300 horas", file:"assets/Certifiaciones/Screenshot%202026-08-22%20135525.png", verify:"https://freecodecamp.org/certification/jhimyhilton/responsive-web-design"},
-    {dateEn:"Certificate", dateEs:"Certificado", titleEn:"HTML5 & CSS Certificate", titleEs:"Certificado HTML5 y CSS", subEn:"", subEs:""},
     {dateEn:"Training", dateEs:"Formación", titleEn:"Basic Computer Technical Training", titleEs:"Formación técnica básica en computadoras", subEn:"", subEs:""}
   ];
 
