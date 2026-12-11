@@ -7,7 +7,7 @@
       "hero.kicker":"Open to Data Analyst opportunities","hero.name":"Jhimy Hilton Castillo","hero.role":"Data Analyst | Information Systems Graduate",
       "hero.tagline":"Turning data into clear insight for better decisions.","hero.location":"San Juan, Puerto Rico","hero.languages":"Spanish & English",
       "hero.cta1":"View Projects","hero.cta2":"Download Résumé","hero.cta3":"Contact Me","hero.scroll":"SCROLL",
-      "band.degree":"Bachelor's Degree, Computerized Info. Systems","band.uni":"Universidad Ana G. Méndez","band.gpaLabel":"Academic performance",
+      "band.degree":"BBA — Information Systems","band.uni":"Universidad Ana G. Méndez","band.gpaLabel":"Academic performance",
       "band.bilingual":"Bilingual","band.bilingualSub":"Spanish & English","band.based":"Based in San Juan, PR","band.basedSub":"Puerto Rico",
       "band.remote":"Open to Remote","band.remoteSub":"US & PR",
       "about.eyebrow":"About Me","about.title":"From the court to the query.",
@@ -41,7 +41,7 @@
       "hero.kicker":"Disponible para oportunidades como Data Analyst","hero.name":"Jhimy Hilton Castillo","hero.role":"Data Analyst | Graduado en Sistemas de Información",
       "hero.tagline":"Transformando datos en información clara para tomar mejores decisiones.","hero.location":"San Juan, Puerto Rico","hero.languages":"Español e inglés",
       "hero.cta1":"Ver Proyectos","hero.cta2":"Descargar Résumé","hero.cta3":"Contactarme","hero.scroll":"DESLIZA",
-      "band.degree":"Bachillerato en Sistemas de Información Computarizada","band.uni":"Universidad Ana G. Méndez","band.gpaLabel":"Desempeño académico",
+      "band.degree":"Bachillerato en Administración de Empresas — Sistemas de Información","band.uni":"Universidad Ana G. Méndez","band.gpaLabel":"Desempeño académico",
       "band.bilingual":"Bilingüe","band.bilingualSub":"Español e inglés","band.based":"Basado en San Juan, PR","band.basedSub":"Puerto Rico",
       "band.remote":"Disponible para remoto","band.remoteSub":"EE. UU. y PR",
       "about.eyebrow":"Sobre mí","about.title":"De la cancha a la consulta SQL.",
@@ -137,10 +137,10 @@
   ];
 
   var TIMELINE = [
-    {dateEn:"2026", dateEs:"2026", titleEn:"Bachelor's Degree — Computerized Information Systems", titleEs:"Bachillerato — Sistemas de Información Computarizada", subEn:"Universidad Ana G. Méndez · GPA 3.91", subEs:"Universidad Ana G. Méndez · GPA 3.91"},
-    {dateEn:"Certificate", dateEs:"Certificado", titleEn:"AI Agent Certificate", titleEs:"AI Agent Certificate", subEn:"", subEs:""},
-    {dateEn:"Certificate", dateEs:"Certificado", titleEn:"Responsive Designer Certificate", titleEs:"Responsive Designer Certificate", subEn:"", subEs:""},
-    {dateEn:"Certificate", dateEs:"Certificado", titleEn:"HTML5 & CSS Certificate", titleEs:"HTML5 & CSS Certificate", subEn:"", subEs:""},
+    {dateEn:"May 2026", dateEs:"Mayo 2026", titleEn:"Bachelor of Business Administration — Information Systems", titleEs:"Bachillerato en Administración de Empresas — Sistemas de Información", subEn:"Ana G. Mendez University · GPA 3.91", subEs:"Ana G. Mendez University · GPA 3.91", honors:"Summa Cum Laude", file:"assets/Certifiaciones/Ana%20G.%20Mendes%20University.pdf", diploma:true},
+    {dateEn:"May 29, 2026", dateEs:"29 de mayo de 2026", titleEn:"AI Course: From Zero to Agents", titleEs:"Curso de IA: De 0 a Agentes", subEn:"BIG school & Jon Hernández · Certificate of attendance · 6 hours", subEs:"BIG school y Jon Hernández · Certificado de asistencia · 6 horas", file:"assets/Certifiaciones/1780078031375.jpg"},
+    {dateEn:"September 13, 2025", dateEs:"13 de septiembre de 2025", titleEn:"Legacy Responsive Web Design V8", titleEs:"Legacy Responsive Web Design V8", subEn:"freeCodeCamp · Developer certification · Approximately 300 hours", subEs:"freeCodeCamp · Certificación de desarrollador · Aproximadamente 300 horas", file:"assets/Certifiaciones/Screenshot%202026-08-22%20135525.png", verify:"https://freecodecamp.org/certification/jhimyhilton/responsive-web-design"},
+    {dateEn:"Certificate", dateEs:"Certificado", titleEn:"HTML5 & CSS Certificate", titleEs:"Certificado HTML5 y CSS", subEn:"", subEs:""},
     {dateEn:"Training", dateEs:"Formación", titleEn:"Basic Computer Technical Training", titleEs:"Formación técnica básica en computadoras", subEn:"", subEs:""}
   ];
 
@@ -236,7 +236,10 @@
       return '<div class="tl-item reveal"><span class="tl-dot"></span>'
         + '<div class="tl-date">'+ (currentLang==="en"?t.dateEn:t.dateEs) +'</div>'
         + '<h4>'+ (currentLang==="en"?t.titleEn:t.titleEs) +'</h4>'
-        + (t.subEn ? '<p>'+ (currentLang==="en"?t.subEn:t.subEs) +'</p>' : '')
+        + (t.subEn ? '<p>'+ esc(currentLang==="en"?t.subEn:t.subEs) +'</p>' : '')
+        + (t.honors ? '<div class="credential-honors">'+esc(t.honors)+'</div>' : '')
+        + (t.file ? '<div class="credential-actions"><a class="btn" href="'+t.file+'" target="_blank" rel="noopener noreferrer">'+(currentLang==="en"?(t.diploma?"View Diploma":"View Certificate"):(t.diploma?"Ver diploma":"Ver certificado"))+'</a><a class="btn" href="'+t.file+'" download>'+(currentLang==="en"?"Download":"Descargar")+'</a>'+(t.verify?'<a class="btn" href="'+t.verify+'" target="_blank" rel="noopener noreferrer">'+(currentLang==="en"?"Verify Credential":"Verificar credencial")+'</a>':'')+'</div>' : '')
+        + (t.file && !t.diploma ? '<a class="credential-preview" href="'+t.file+'" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="'+t.file+'" alt="'+esc(currentLang==="en"?t.titleEn:t.titleEs)+'"></a>' : '')
         + '</div>';
     }).join("");
   }
