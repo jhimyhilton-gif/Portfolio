@@ -31,7 +31,7 @@
       "resume.eyebrow":"Résumé","resume.title":"Get the full picture","resume.sub":"A one page summary of my education, skills, and background — ready to download.",
       "resume.download":"Download PDF","resume.previewBadge":"Preview","resume.pendingBadge":"Résumé PDF ready to download",
       "contact.eyebrow":"Contact","contact.title":"Let's talk data","contact.sub":"Open to Data Analyst, BI Analyst, and Junior Data Analyst roles — remote or in Puerto Rico.",
-      "contact.name":"Name","contact.email":"Email","contact.company":"Company","contact.reason":"Reason for contact","contact.message":"Message","contact.send":"Send Message",
+      "contact.name":"Name","contact.email":"Email","contact.company":"Company","contact.reason":"Reason for contact","contact.message":"Message","contact.send":"Send Message","contact.provider":"Send using","contact.defaultMail":"Default email app (Apple Mail, etc.)",
       "contact.linkedinSub":"Professional profile","contact.githubSub":"Code & projects","contact.emailLabel":"Email","contact.emailSub":"Direct contact","contact.phoneLabel":"Phone","contact.phoneSub":"Call or text",
       "contact.placeholder":"Placeholder","contact.placeholder2":"LinkedIn (placeholder)","contact.placeholder3":"GitHub (placeholder)",
       "footer.tag":"Data Analyst Portfolio"
@@ -65,7 +65,7 @@
       "resume.eyebrow":"Résumé","resume.title":"Conoce el panorama completo","resume.sub":"Un resumen de una página con mi educación, habilidades y trayectoria — listo para descargar.",
       "resume.download":"Descargar PDF","resume.previewBadge":"Vista previa","resume.pendingBadge":"Résumé en PDF listo para descargar",
       "contact.eyebrow":"Contacto","contact.title":"Hablemos de datos","contact.sub":"Disponible para roles de Data Analyst, BI Analyst y Junior Data Analyst — remoto o en Puerto Rico.",
-      "contact.name":"Nombre","contact.email":"Correo electrónico","contact.company":"Empresa","contact.reason":"Motivo del contacto","contact.message":"Mensaje","contact.send":"Enviar Mensaje",
+      "contact.name":"Nombre","contact.email":"Correo electrónico","contact.company":"Empresa","contact.reason":"Motivo del contacto","contact.message":"Mensaje","contact.send":"Enviar Mensaje","contact.provider":"Enviar mediante","contact.defaultMail":"Aplicación de correo predeterminada (Apple Mail, etc.)",
       "contact.linkedinSub":"Perfil profesional","contact.githubSub":"Código y proyectos","contact.emailLabel":"Correo","contact.emailSub":"Contacto directo","contact.phoneLabel":"Teléfono","contact.phoneSub":"Llama o envía un mensaje",
       "contact.placeholder":"Provisional","contact.placeholder2":"LinkedIn (provisional)","contact.placeholder3":"GitHub (provisional)",
       "footer.tag":"Portafolio de Data Analyst"
@@ -362,7 +362,18 @@
     var body = encodeURIComponent(
       "Name: " + name + "\nEmail: " + email + "\nCompany: " + company + "\nReason: " + reason + "\n\n" + message
     );
-    window.location.href = "mailto:jhimyhilton@gmail.com?subject=" + subject + "&body=" + body;
+    var to = encodeURIComponent("jhimyhilton@gmail.com");
+    var provider = f.elements.emailProvider ? f.elements.emailProvider.value : "default";
+    var urls = {
+      gmail: "https://mail.google.com/mail/?view=cm&fs=1&to=" + to + "&su=" + subject + "&body=" + body,
+      outlook: "https://outlook.live.com/mail/0/deeplink/compose?to=" + to + "&subject=" + subject + "&body=" + body,
+      yahoo: "https://compose.mail.yahoo.com/?to=" + to + "&subject=" + subject + "&body=" + body
+    };
+    if (urls[provider]) {
+      window.open(urls[provider], "_blank", "noopener,noreferrer");
+    } else {
+      window.location.href = "mailto:jhimyhilton@gmail.com?subject=" + subject + "&body=" + body;
+    }
   });
 
   // init: restore language preference
