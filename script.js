@@ -351,29 +351,45 @@
   var resumePreviewBox = document.getElementById("resumePreviewBox");
   if(resumePreviewBox){ resumePreviewBox.addEventListener("click", triggerResumeDownload); }
 
-  // contact form -> mailto (no backend in this static build)
-  document.getElementById("contactForm").addEventListener("submit", function(e){
+  // Send contact form directly through Formspree.
+  var contactForm = document.getElementById("contactForm");
+  var contactState = "";
+  var contactMessages = {
+    en: {sending:"Sending message…",success:"Message sent successfully! Thank you for reaching out.",error:"Unable to send your message. Please try again.",limit:"Too many requests. Please wait and try again."},
+    es: {sending:"Enviando mensaje…",success:"¡Mensaje enviado correctamente! Gracias por contactarme.",error:"No se pudo enviar el mensaje. Inténtalo nuevamente.",limit:"Demasiadas solicitudes. Espera e inténtalo nuevamente."}
+  };
+  function renderContactStatus(){
+    var status = document.getElementById("contactStatus");
+    if(status) status.textContent = contactMessages[currentLang][contactState] || "";
+  }
+  contactForm.addEventListener("submit", async function(e){
     e.preventDefault();
-    var f = e.target;
-    var name = f.name.value, email = f.email.value, company = f.company.value, message = f.message.value;
-    var reasonEl = f.querySelector('input[name="reason"]:checked');
-    var reason = reasonEl ? reasonEl.value : "";
-    var subject = encodeURIComponent("Portfolio contact — " + name);
-    var body = encodeURIComponent(
-      "Name: " + name + "\nEmail: " + email + "\nCompany: " + company + "\nReason: " + reason + "\n\n" + message
-    );
-    var to = encodeURIComponent("jhimyhilton@gmail.com");
-    var provider = f.elements.emailProvider ? f.elements.emailProvider.value : "default";
-    var urls = {
-      gmail: "https://mail.google.com/mail/?view=cm&fs=1&to=" + to + "&su=" + subject + "&body=" + body,
-      outlook: "https://outlook.live.com/mail/0/deeplink/compose?to=" + to + "&subject=" + subject + "&body=" + body,
-      yahoo: "https://compose.mail.yahoo.com/?to=" + to + "&subject=" + subject + "&body=" + body
-    };
-    if (urls[provider]) {
-      window.open(urls[provider], "_blank", "noopener,noreferrer");
-    } else {
-      window.location.href = "mailto:jhimyhilton@gmail.com?subject=" + subject + "&body=" + body;
+    var button = contactForm.querySelector('button[type="submit"]');
+    if(button.disabled) return;
+    button.disabled = true;
+    contactState = "sending";
+    renderContactStatus();
+    try {
+      var response = await fetch(contactForm.action, {
+        method: "POST",
+        body: new FormData(contactForm),
+        headers: {Accept: "application/json"}
+      });
+      if(response.ok){
+        contactForm.reset();
+        contactState = "success";
+      } else {
+        contactState = response.status === 429 ? "limit" : "error";
+      }
+    } catch(error){
+      contactState = "error";
+    } finally {
+      button.disabled = false;
+      renderContactStatus();
     }
+  });
+  document.querySelectorAll(".lang-toggle button").forEach(function(button){
+    button.addEventListener("click", renderContactStatus);
   });
 
   // init: restore language preference
