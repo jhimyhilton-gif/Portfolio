@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Analyst Job Market Analysis with SQL | Jhimy Hilton Castillo</title>
+<meta name="description" content="PostgreSQL case study: skill demand and reported salaries in 2023 Data Analyst job postings.">
+<link rel="canonical" href="https://jhimyhilton.com/projects/sql-job-market-analysis/">
+<link rel="alternate" hreflang="en" href="https://jhimyhilton.com/projects/sql-job-market-analysis/">
+<link rel="alternate" hreflang="es" href="https://jhimyhilton.com/es/proyectos/analisis-mercado-laboral-sql/">
+<link rel="alternate" hreflang="x-default" href="https://jhimyhilton.com/projects/sql-job-market-analysis/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Data Analyst Job Market Analysis with SQL | Jhimy Hilton Castillo">
+<meta property="og:description" content="PostgreSQL case study: skill demand and reported salaries in 2023 Data Analyst job postings.">
+<meta property="og:url" content="https://jhimyhilton.com/projects/sql-job-market-analysis/">
+<meta property="og:image" content="https://jhimyhilton.com/assets/images/project-visualization.webp">
+<meta property="og:image:alt" content="Skill demand and salary scatter plot">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="case-header"><div class="wrap"><a class="logo" href="/"><span class="logo-dot"></span> Jhimy Hilton Castillo</a><nav class="lang-toggle" aria-label="Language"><a href="/projects/sql-job-market-analysis/" lang="en" hreflang="en" class="active" aria-current="page">EN</a><a href="/es/proyectos/analisis-mercado-laboral-sql/" lang="es" hreflang="es">ES</a></nav></div></header>
+<main class="case-study" id="main-content"><div class="wrap">
+<p class="breadcrumb"><a href="/#projects">← Back to projects</a></p>
+<h1>Data Analyst Job Market Analysis with SQL</h1><p>PostgreSQL case study: skill demand and reported salaries in 2023 Data Analyst job postings.</p>
+<div class="project-tools"><span class="tag">SQL</span><span class="tag">PostgreSQL</span><span class="tag">CTEs</span><span class="tag">JOIN</span></div>
+<h2>Business question</h2><p>Which skills should an aspiring Data Analyst learn first? This project uses a 2023 job-posting dataset to compare demand and reported salaries, not to predict today's market.</p>
+<h2>Data and tools</h2><p>Job-posting dataset from <a class="source-link" href="https://lukebarousse.com/sql">Luke Barousse's SQL course</a>, including jobs, locations, companies, skills and reported salaries. I used PostgreSQL, VS Code, CTEs, joins and aggregate functions. The chart of top-paying postings was created with ChatGPT's assistance using my SQL output.</p>
+<h2>Five questions, five analyses</h2><ol>
+<li><strong>Top-paying roles:</strong> the ten postings labeled Anywhere with reported annual salary ranged from $184,000 to $650,000, spanning different seniority levels.</li>
+<li><strong>Skills in those roles:</strong> SQL, Python, R, Azure, PySpark, pandas, Databricks and Jupyter appeared among the listed skills.</li>
+<li><strong>Demand:</strong> SQL (92,628 postings), Excel (67,031), Python (57,326) and Tableau (46,554); Power BI rounded out the top five. This query covers all Data Analyst postings in the dataset, with or without salary information.</li>
+<li><strong>Salary by skill:</strong> among remote postings with reported salaries, PySpark led average annual salary ($208,172). No minimum posting count was required.</li>
+<li><strong>Demand and salary:</strong> among remote postings with reported salaries and at least 11 postings per skill, Go led average annual salary ($115,320).</li></ol>
+<h2>Recommendations and limitations</h2><p>The results support starting with SQL and Excel, then learning Python and a visualization tool. Salary averages describe postings mentioning a skill, not a causal salary premium. Experience, employer and other required skills also affect salaries. Query filters vary by question, and the dataset is from 2023.</p>
+<figure class="viz-figure"><img src="/assets/images/project-visualization.webp" alt="Scatter plot of posting count versus average reported annual salary by skill"><figcaption>2023 remote Data Analyst postings with reported salary.</figcaption></figure>
+<h2>Reproduce the analysis</h2><p>Load the course dataset into PostgreSQL and run the five queries in the repository. Refer to the documentation for filters and charts.</p>
+<div class="project-actions"><a class="btn btn-primary" href="https://github.com/jhimyhilton-gif/SQL_Project_Data_Job_Analysis">View project on GitHub</a><a class="btn btn-ghost" href="https://github.com/jhimyhilton-gif/SQL_Project_Data_Job_Analysis/tree/main/project_sql">SQL queries</a><a class="btn btn-ghost" href="/#contact">Contact me</a></div>
+</div></main>
+<footer><div class="wrap"><p>© 2026 Jhimy Hilton Castillo · Data Analytics Portfolio</p></div></footer>
+</body>
+</html>
