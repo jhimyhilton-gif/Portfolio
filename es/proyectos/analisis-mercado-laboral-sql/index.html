@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Análisis del mercado laboral de Data Analysts con SQL | Jhimy Hilton Castillo</title>
+<meta name="description" content="Caso de estudio en PostgreSQL: demanda de habilidades y salarios reportados en ofertas de Data Analyst de 2023.">
+<link rel="canonical" href="https://jhimyhilton.com/es/proyectos/analisis-mercado-laboral-sql/">
+<link rel="alternate" hreflang="en" href="https://jhimyhilton.com/projects/sql-job-market-analysis/">
+<link rel="alternate" hreflang="es" href="https://jhimyhilton.com/es/proyectos/analisis-mercado-laboral-sql/">
+<link rel="alternate" hreflang="x-default" href="https://jhimyhilton.com/projects/sql-job-market-analysis/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Análisis del mercado laboral de Data Analysts con SQL | Jhimy Hilton Castillo">
+<meta property="og:description" content="Caso de estudio en PostgreSQL: demanda de habilidades y salarios reportados en ofertas de Data Analyst de 2023.">
+<meta property="og:url" content="https://jhimyhilton.com/es/proyectos/analisis-mercado-laboral-sql/">
+<meta property="og:image" content="https://jhimyhilton.com/assets/images/project-visualization.webp">
+<meta property="og:image:alt" content="Gráfico de demanda y salario por habilidad">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Saltar al contenido</a>
+<header class="case-header"><div class="wrap"><a class="logo" href="/es/"><span class="logo-dot"></span> Jhimy Hilton Castillo</a><nav class="lang-toggle" aria-label="Idioma"><a href="/projects/sql-job-market-analysis/" lang="en" hreflang="en">EN</a><a href="/es/proyectos/analisis-mercado-laboral-sql/" lang="es" hreflang="es" class="active" aria-current="page">ES</a></nav></div></header>
+<main class="case-study" id="main-content"><div class="wrap">
+<p class="breadcrumb"><a href="/es/#projects">← Volver a proyectos</a></p>
+<h1>Análisis del mercado laboral de Data Analysts con SQL</h1><p>Caso de estudio en PostgreSQL: demanda de habilidades y salarios reportados en ofertas de Data Analyst de 2023.</p>
+<div class="project-tools"><span class="tag">SQL</span><span class="tag">PostgreSQL</span><span class="tag">CTEs</span><span class="tag">JOIN</span></div>
+<h2>Pregunta de negocio</h2><p>¿Qué habilidades conviene estudiar primero si busco un puesto de Data Analyst? Este proyecto utiliza un conjunto de ofertas de 2023 para comparar demanda y salarios reportados, no para predecir el mercado actual.</p>
+<h2>Datos y herramientas</h2><p>Dataset de ofertas laborales del <a class="source-link" href="https://lukebarousse.com/sql">curso de SQL de Luke Barousse</a>: puestos, ubicaciones, empresas, habilidades y salarios reportados. Utilicé PostgreSQL, VS Code, CTE, JOIN y funciones agregadas. El gráfico de salarios de los puestos mejor pagados se realizó con ayuda de ChatGPT a partir de los resultados SQL.</p>
+<h2>Cinco preguntas, cinco análisis</h2><ol>
+<li><strong>Puestos mejor pagados:</strong> las 10 ofertas con ubicación Anywhere y salario anual reportado oscilaron entre $184,000 y $650,000; incluyen distintos niveles de antigüedad.</li>
+<li><strong>Habilidades de esos puestos:</strong> SQL, Python, R, Azure, PySpark, pandas, Databricks y Jupyter aparecieron entre las habilidades.</li>
+<li><strong>Demanda:</strong> SQL (92.628 ofertas), Excel (67.031), Python (57.326) y Tableau (46.554); Power BI completó los cinco primeros. Este análisis incluye todas las ofertas de Data Analyst del dataset, con o sin salario reportado.</li>
+<li><strong>Salario por habilidad:</strong> entre ofertas remotas con salario reportado, PySpark encabezó el promedio anual ($208,172). No se exigió un mínimo de ofertas por habilidad.</li>
+<li><strong>Demanda y salario:</strong> en ofertas remotas con salario reportado y al menos 11 ofertas por habilidad, Go encabezó el promedio anual ($115,320).</li></ol>
+<h2>Recomendaciones y limitaciones</h2><p>Los resultados apoyan comenzar con SQL y Excel, continuar con Python y una herramienta de visualización. Los promedios describen ofertas que mencionan una habilidad, no el efecto de esa habilidad sobre el salario. La experiencia, el empleador y otros requisitos también influyen. Cada consulta usa filtros diferentes; el dataset corresponde a 2023.</p>
+<figure class="viz-figure"><img src="/assets/images/project-visualization.webp" alt="Dispersión de demanda frente a salario anual promedio por habilidad"><figcaption>Ofertas de Data Analyst remotas de 2023 con salario reportado.</figcaption></figure>
+<h2>Reproducir el análisis</h2><p>Carga el dataset del curso en PostgreSQL y ejecuta las cinco consultas en el repositorio. Consulta la documentación para revisar los filtros y gráficos.</p>
+<div class="project-actions"><a class="btn btn-primary" href="https://github.com/jhimyhilton-gif/SQL_Project_Data_Job_Analysis">Ver proyecto en GitHub</a><a class="btn btn-ghost" href="https://github.com/jhimyhilton-gif/SQL_Project_Data_Job_Analysis/tree/main/project_sql">Consultas SQL</a><a class="btn btn-ghost" href="/es/#contact">Contactarme</a></div>
+</div></main>
+<footer><div class="wrap"><p>© 2026 Jhimy Hilton Castillo · Portafolio de Data Analytics</p></div></footer>
+</body>
+</html>
