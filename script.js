@@ -175,6 +175,7 @@
       if(response.ok){
         contactForm.reset();
         contactState = "success";
+        document.dispatchEvent(new Event("portfolio:contact-success"));
       } else {
         contactState = response.status === 429 ? "limit" : "error";
       }
