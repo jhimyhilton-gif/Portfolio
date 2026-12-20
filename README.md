@@ -42,7 +42,7 @@ The contact form submits through Formspree; no custom backend is needed. Google 
 
 Publish the repository root with GitHub Pages only after reviewing the pull request. After publication, submit the sitemap in Google Search Console and inspect the four URLs. SEO changes do not guarantee indexation or ranking.
 
-Google Analytics is not configured yet: setting up a GA4 property and measurement ID, privacy disclosure and applicable consent controls is necessary before enabling collection. Suggested events: project click, résumé download, LinkedIn/GitHub click, language switch and successful contact submission (never include personal form fields). A public social preview card and repo topics can be added separately.
+Google Analytics 4 uses the consent-gated `/analytics.js` on the four public pages and privacy pages. The web stream measurement ID is `G-WWMQX7G1C1`. Google tags load on the production domain only after opt-in. Advertising signals are disabled; URLs exclude query strings and fragments, and no contact form fields are sent. Events include `project_click`, `resume_download`, `linkedin_click`, `github_click`, `language_change`, `quote_click`, and `generate_lead` (successful Formspree response only). Visitors can withdraw consent from the footer. Privacy notices: `/privacy/` and `/es/privacidad/`. Test in GA4 Realtime after deployment with consent; collection is not verified until a real event arrives.
 
 ## Contact
 

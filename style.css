@@ -378,3 +378,16 @@ footer .foot-links{display:flex; justify-content:center; gap:22px; margin-bottom
 .reason-chip:focus-within{outline:3px solid var(--accent-2);outline-offset:3px;}
 @media(max-width:680px){html:not(.enhanced) #header{position:relative;}html:not(.enhanced) .navbar{flex-wrap:wrap;}html:not(.enhanced) .nav-links{order:3;width:100%;}html:not(.enhanced) .hero{padding-top:76px;}}
 @media(min-width:681px) and (max-width:1020px){.navbar{gap:12px;}.nav-links{gap:10px;font-size:.76rem;}.logo{font-size:.88rem;}.lang-toggle a{padding:7px 8px;}}
+
+/* Analytics consent: optional, non-blocking, equally prominent choices. */
+.privacy-footer{display:flex;justify-content:center;flex-wrap:wrap;gap:12px 24px;padding-top:12px;color:var(--text-dim);font-size:.85rem;}
+.privacy-footer a,.privacy-footer button{color:inherit;text-decoration:underline;}
+.privacy-footer button{font:inherit;background:none;border:0;cursor:pointer;}
+.privacy-banner{position:fixed;z-index:1001;bottom:16px;right:16px;max-width:min(400px,calc(100% - 32px));padding:20px;background:var(--panel);border:1px solid var(--border-strong);border-radius:var(--radius);box-shadow:0 16px 50px #0009;}
+.privacy-banner[hidden]{display:none!important;}
+.privacy-banner h2{font-size:1.15rem;margin:0 0 8px;}
+.privacy-banner p{font-size:.9rem;color:var(--text-dim);margin:0 0 10px;}
+.privacy-banner a{font-size:.85rem;color:var(--accent-2);text-decoration:underline;}
+.privacy-actions{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap;}
+.privacy-actions .btn{flex:1 1 130px;justify-content:center;padding:10px 12px;background:rgba(255,255,255,.05);color:var(--text);border-color:var(--border-strong);font-size:.85rem;}
+.privacy-status:empty{display:none;}
